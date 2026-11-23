@@ -35,11 +35,11 @@
     <category term="开发工具" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/"/>
     
     
-    <category term="Java" scheme="https://www.shallowrecall.top/tags/Java/"/>
-    
     <category term="ARES" scheme="https://www.shallowrecall.top/tags/ARES/"/>
     
     <category term="检索" scheme="https://www.shallowrecall.top/tags/%E6%A3%80%E7%B4%A2/"/>
+    
+    <category term="Java" scheme="https://www.shallowrecall.top/tags/Java/"/>
     
     <category term="RAG" scheme="https://www.shallowrecall.top/tags/RAG/"/>
     
@@ -70,11 +70,11 @@
     
     <category term="Java" scheme="https://www.shallowrecall.top/tags/Java/"/>
     
-    <category term="MyBatis-Plus" scheme="https://www.shallowrecall.top/tags/MyBatis-Plus/"/>
-    
     <category term="Spring Boot" scheme="https://www.shallowrecall.top/tags/Spring-Boot/"/>
     
     <category term="Vue 3" scheme="https://www.shallowrecall.top/tags/Vue-3/"/>
+    
+    <category term="MyBatis-Plus" scheme="https://www.shallowrecall.top/tags/MyBatis-Plus/"/>
     
     <category term="工程化" scheme="https://www.shallowrecall.top/tags/%E5%B7%A5%E7%A8%8B%E5%8C%96/"/>
     
@@ -159,15 +159,15 @@
     <category term="复盘类" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E5%A4%8D%E7%9B%98%E7%B1%BB/"/>
     
     
-    <category term="微服务" scheme="https://www.shallowrecall.top/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/"/>
-    
-    <category term="踩坑记录" scheme="https://www.shallowrecall.top/tags/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/"/>
-    
     <category term="电商" scheme="https://www.shallowrecall.top/tags/%E7%94%B5%E5%95%86/"/>
     
     <category term="库存" scheme="https://www.shallowrecall.top/tags/%E5%BA%93%E5%AD%98/"/>
     
+    <category term="微服务" scheme="https://www.shallowrecall.top/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/"/>
+    
     <category term="事件驱动" scheme="https://www.shallowrecall.top/tags/%E4%BA%8B%E4%BB%B6%E9%A9%B1%E5%8A%A8/"/>
+    
+    <category term="踩坑记录" scheme="https://www.shallowrecall.top/tags/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/"/>
     
   </entry>
   
@@ -190,48 +190,15 @@
     <category term="复盘类" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E5%A4%8D%E7%9B%98%E7%B1%BB/"/>
     
     
+    <category term="微服务" scheme="https://www.shallowrecall.top/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/"/>
+    
+    <category term="踩坑记录" scheme="https://www.shallowrecall.top/tags/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/"/>
+    
     <category term="支付" scheme="https://www.shallowrecall.top/tags/%E6%94%AF%E4%BB%98/"/>
     
     <category term="UseePay" scheme="https://www.shallowrecall.top/tags/UseePay/"/>
     
     <category term="Webhook" scheme="https://www.shallowrecall.top/tags/Webhook/"/>
-    
-    <category term="微服务" scheme="https://www.shallowrecall.top/tags/%E5%BE%AE%E6%9C%8D%E5%8A%A1/"/>
-    
-    <category term="踩坑记录" scheme="https://www.shallowrecall.top/tags/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>用 Three.js 给家庭网络做一个 3D 服务拓扑(含公网访问码门户)</title>
-    <link href="https://www.shallowrecall.top/posts/d5624bc1.html"/>
-    <id>https://www.shallowrecall.top/posts/d5624bc1.html</id>
-    <published>2026-11-01T16:00:00.000Z</published>
-    <updated>2026-11-01T16:00:00.000Z</updated>
-    
-    <content type="html"><![CDATA[<h1 id="🧭-用-Three-js-给家庭网络做一个-3D-服务拓扑-含公网访问码门户"><a href="#🧭-用-Three-js-给家庭网络做一个-3D-服务拓扑-含公网访问码门户" class="headerlink" title="🧭 用 Three.js 给家庭网络做一个 3D 服务拓扑(含公网访问码门户)"></a>🧭 用 Three.js 给家庭网络做一个 3D 服务拓扑(含公网访问码门户)</h1><blockquote><p>🧭 <strong>Homelab 折腾系列</strong>(按阅读顺序):<a href="/posts/j4125-esxi-all-in-one-notes.html">J4125 全闪 AIO</a> → <a href="/posts/esxi-sata-passthrough-disaster-review.html">存储消失事故复盘</a> → <a href="/posts/32625d0d.html">OpenList 全家桶</a> → <a href="/posts/1c191034.html">局域网监控全家桶</a> → <strong><a href="/posts/d5624bc1.html">3D 服务拓扑</a></strong>。本文为系列第五篇。</p></blockquote><blockquote><p>💡 「服务部署在哪台主机的哪个端口」这件事,表格记不住、2D 图看不清、力导向图会乱。所以花了一个版本迭代出一个自定义 Three.js 场景:固定的网络层级 + 会转风扇的硬件模型 + 实时指标驱动,再配一套有时效的访问码门户放到公网。</p></blockquote><span id="more"></span><h2 id="0-为什么不用现成方案"><a href="#0-为什么不用现成方案" class="headerlink" title="0. 为什么不用现成方案"></a>0. 为什么不用现成方案</h2><p>动手前先排除了四个候选:</p><table><thead><tr><th>方案</th><th>结论</th></tr></thead><tbody><tr><td>3d-force-graph &#x2F; react-force-graph-3d</td><td>生态成熟,但<strong>力导向布局会打乱固定网络层级</strong></td></tr><tr><td>Grafana Node Graph</td><td>适合调用链,端口和主机卡交互展示不自由</td></tr><tr><td>Cytoscape.js</td><td>2D 图能力强,不是真 3D</td></tr><tr><td>NetBox Topology</td><td>适配 NetBox 资产模型,部署重,与现有 NetAlertX&#x2F;8789 栈冲突</td></tr></tbody></table><p>我的需求核心是清楚表达<strong>层级 + 端口归属</strong>,还要保留拖拽旋转、缩放、搜索、点击详情——所以最终用 Three.js 自定义场景,不用通用力导向图。</p><h2 id="1-分层设计"><a href="#1-分层设计" class="headerlink" title="1. 分层设计"></a>1. 分层设计</h2><p>拓扑按真实网络层级组织,而不是随机布局:</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">互联网 → 公网网关 → 主路由 → 主机 → 服务:端口</span><br></pre></td></tr></table></figure><p>12 个拓扑节点、56 条服务&#x2F;端口映射、25 台 LAN 设备。点击节点打开右侧详情,列出全部服务、端口和访问链接;选中主机还会展开 3D 服务轨道,按 Web&#x2F;API、监控、存储&#x2F;媒体、自动化&#x2F;通知分组。</p><p><img src="/img/minio-mirror/2026/11/02/6ae89ed100ec2.webp" alt="拓扑总览"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89f423a30c.webp" alt="服务轨道展开"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89ef5d18ad.webp" alt="端口锁定与详情"></p><p>快捷键:<code>/</code> 搜索、<code>O</code> 服务轨道、<code>E</code> 硬件剖视、<code>D</code> 故障演练、<code>Esc</code> 逐级退出。桌面端斜视 3D 布局,移动端自动切两列纵向布局。</p><h2 id="2-数据链路-浏览器不碰凭据"><a href="#2-数据链路-浏览器不碰凭据" class="headerlink" title="2. 数据链路:浏览器不碰凭据"></a>2. 数据链路:浏览器不碰凭据</h2><p>架构上最重要的一条约束:<strong>浏览器只访问同源接口</strong>,不接触 Beszel 凭据或数据库文件。</p><p><img src="/img/minio-mirror/2026/11/02/6ae89e68446d8.webp" alt="数据链路与公网访问"></p><ul><li><code>metrics_bridge.py</code> 以<strong>只读</strong>方式访问 Beszel 的 SQLite,合并 NetAlertX 在线状态和可选的 Kuma 状态页,每 15 秒<strong>原子更新</strong> <code>metrics.json</code></li><li><code>server.py</code> 负责静态文件和 8789 同源代理(<code>/api/status</code>、<code>/api/devices</code>),带缓存和后台预热,避免跨域和浏览器私网限制</li><li>指标超过 90 秒未更新自动标记 <code>STALE</code>,接口不可用时回退到静态拓扑状态;<code>/api/metrics/health</code> 暴露指标年龄供告警判断</li></ul><p>实时感的映射规则:CPU 驱动设备光晕和风扇转速,磁盘 I&#x2F;O 驱动硬盘灯频率,网络流量驱动连线光粒子密度与速度;NetAlertX 离线的设备熄灯、外壳降透明、连线变灰。</p><h2 id="3-硬件微缩模型-GLB-Draco"><a href="#3-硬件微缩模型-GLB-Draco" class="headerlink" title="3. 硬件微缩模型:GLB + Draco"></a>3. 硬件微缩模型:GLB + Draco</h2><p>路由器、NAS、1U 服务器、塔式 PC、Mac mini、SBC 六类硬件模型,程序化生成,不依赖第三方素材授权:</p><ul><li>GLB 分 <strong>high&#x2F;low 双档</strong>:桌面加载高模,移动端和低配设备自动加载低模;异步替换程序化外壳,加载失败自动回退</li><li>机箱带盘位、网口、状态灯、散热格栅和可动画风扇,LED 与风扇持续运行</li><li>12 个 GLB + Draco 运行时合计约 <strong>1.17 MiB</strong>,低于 8 MiB 首屏资源预算</li><li>Draco 解码器本地化(<code>public/draco/</code>),不依赖 CDN</li></ul><p><img src="/img/minio-mirror/2026/11/02/6ae89ea8ec6c5.webp" alt="GLB 硬件细节"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89e8d0a1d8.webp" alt="硬件爆炸视图"></p><p><code>npm run assets:verify</code> 会校验 12 个 GLB、文件头和体积预算——三个 CI workflow 都先跑它,防止资产回归。</p><h2 id="4-公网访问-访问码门户"><a href="#4-公网访问-访问码门户" class="headerlink" title="4. 公网访问:访问码门户"></a>4. 公网访问:访问码门户</h2><p>公网入口用独立 Cloudflare Tunnel(主域名 <code>topology.shallowrecall.top</code>,备用 <code>net3d</code>),两层权限:</p><ul><li><strong>访客入口 <code>/access</code></strong>:输入管理员生成的访问码——支持生效&#x2F;过期时间、最大兑换次数、会话时长、禁用&#x2F;延期&#x2F;删除;达到上限后新登录拒绝、已登录会话自然存续</li><li><strong>管理入口 <code>/admin</code></strong>:HTTP Basic Auth,支持快捷有效期、搜索、状态筛选、使用进度和移动端卡片布局</li></ul><p><img src="/img/minio-mirror/2026/11/02/6ae89dea57283.webp" alt="访问码门户"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89e08b3cf2.webp" alt="管理后台"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89df79ee95.webp" alt="移动端管理后台"></p><p>安全要点:</p><ul><li>原始访问码只在创建时显示一次,数据库只存 <strong>SHA-256 哈希</strong>;管理员密码只有 PBKDF2 哈希进环境文件(权限 600)</li><li>会话用 <strong>HMAC 签名 HttpOnly Cookie</strong>,且每次请求都重查数据库状态——禁用访问码会立即注销已有会话</li><li><code>/healthz</code> 匿名可访问供 Cloudflare&#x2F;Uptime Kuma 健康检查;其余页面、静态资源和 <code>/api/*</code> 都要有效会话</li><li>密码登录失败有基础限流,访问页与错误日志遮蔽访问码</li></ul><h2 id="5-CI-CD-Mock-构建-self-hosted-runner"><a href="#5-CI-CD-Mock-构建-self-hosted-runner" class="headerlink" title="5. CI&#x2F;CD:Mock 构建 + self-hosted runner"></a>5. CI&#x2F;CD:Mock 构建 + self-hosted runner</h2><p>三个 GitHub Actions workflow,全部先跑 <code>assets:verify</code> 和 <code>metrics:verify</code>:</p><ul><li><strong>CI</strong>:用 <code>VITE_MOCK_API=true</code> 的 Mock 数据构建,并用 Playwright 生成版本截图</li><li><strong>Deploy</strong>:main 更新后由 <code>.55</code> 上的 self-hosted runner(<code>debian-network-topology</code>)构建,<strong>只更新 <code>/opt/network-topology-3d/dist</code></strong>——不会覆盖 <code>server.py</code>、Basic Auth 环境文件或访问门户</li><li><strong>Release</strong>:推送 <code>v*</code> tag 时用 Mock 数据生成带截图描述的 GitHub Release</li></ul><p>部署面用两个 systemd 服务兜底:主服务 + metrics bridge(notify&#x2F;watchdog,进程卡死自动重启);bridge 告警接 ntfy,每 6 小时最多重复提醒一次。</p><h2 id="6-故障演练与-AI-助手"><a href="#6-故障演练与-AI-助手" class="headerlink" title="6. 故障演练与 AI 助手"></a>6. 故障演练与 AI 助手</h2><p>按 <code>D</code> 打开演练控制台:选择主机和故障服务注入<strong>纯前端合成离线事件</strong>,告警链按互联网 → 网关 → 路由 → 主机逐段点亮,故障设备红色呼吸、风扇降速;演练不写数据库、不发真实通知,最近一次演练持久化到浏览器可回放。</p><p>页面还内嵌了一个服务端 Agent(SSE 流式 + 工具调用),经 OpenAI-compatible 网关(如 new-api)接入,可查询实时状态、检索拓扑,并联动 3D 场景(选中节点、展开服务轨道、硬件剖视、巡检)。工具仅限白名单,管理操作不开放给模型。</p><p><img src="/img/minio-mirror/2026/11/02/6ae89ed100ec2.webp" alt="公网 3D 拓扑"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89eb288895.webp" alt="移动端拓扑"></p><h2 id="7-版本路线"><a href="#7-版本路线" class="headerlink" title="7. 版本路线"></a>7. 版本路线</h2><ul><li><code>v1.0.0-baseline</code>:基础分层拓扑 + 详情面板</li><li><code>v1.1.0</code>:程序化硬件模型、节点聚焦镜头、自动巡检、开场动画</li><li><code>v1.2</code>:GLB 硬件资产 + 回退机制</li><li><code>v1.3</code>:静态拓扑状态回退</li><li><code>v1.4</code>:Beszel&#x2F;NetAlertX 实时遥测桥</li><li><code>v1.5</code>(当前):故障告警链、演练恢复、移动端演练</li></ul><p>源码与 Release:<code>github.com/ShallowRecall/network-topology-3d</code>(私有仓库)</p><blockquote><p>本文首发于 <a href="https://www.shallowrecall.top/">ShallowRecall</a>,转载请注明出处。</p></blockquote>]]></content>
-    
-    
-    <summary type="html">现成拓扑工具都不合身,于是用 Three.js 自研了一个分层 3D 拓扑:互联网 → 网关 → 路由 → 主机 → 服务:端口,Beszel/NetAlertX 实时遥测驱动风扇转速和光粒子,Draco 压缩的 GLB 硬件微缩模型,外加访问码门户和 CI 自动部署。</summary>
-    
-    
-    
-    <category term="技术笔记" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
-    
-    <category term="流程类" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E6%B5%81%E7%A8%8B%E7%B1%BB/"/>
-    
-    
-    <category term="Homelab" scheme="https://www.shallowrecall.top/tags/Homelab/"/>
-    
-    <category term="Cloudflare" scheme="https://www.shallowrecall.top/tags/Cloudflare/"/>
-    
-    <category term="Three.js" scheme="https://www.shallowrecall.top/tags/Three-js/"/>
-    
-    <category term="WebGL" scheme="https://www.shallowrecall.top/tags/WebGL/"/>
-    
-    <category term="可视化" scheme="https://www.shallowrecall.top/tags/%E5%8F%AF%E8%A7%86%E5%8C%96/"/>
-    
-    <category term="CI-CD" scheme="https://www.shallowrecall.top/tags/CI-CD/"/>
     
   </entry>
   
@@ -267,6 +234,39 @@
     <category term="Beszel" scheme="https://www.shallowrecall.top/tags/Beszel/"/>
     
     <category term="ntfy" scheme="https://www.shallowrecall.top/tags/ntfy/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>用 Three.js 给家庭网络做一个 3D 服务拓扑(含公网访问码门户)</title>
+    <link href="https://www.shallowrecall.top/posts/d5624bc1.html"/>
+    <id>https://www.shallowrecall.top/posts/d5624bc1.html</id>
+    <published>2026-11-01T16:00:00.000Z</published>
+    <updated>2026-11-01T16:00:00.000Z</updated>
+    
+    <content type="html"><![CDATA[<h1 id="🧭-用-Three-js-给家庭网络做一个-3D-服务拓扑-含公网访问码门户"><a href="#🧭-用-Three-js-给家庭网络做一个-3D-服务拓扑-含公网访问码门户" class="headerlink" title="🧭 用 Three.js 给家庭网络做一个 3D 服务拓扑(含公网访问码门户)"></a>🧭 用 Three.js 给家庭网络做一个 3D 服务拓扑(含公网访问码门户)</h1><blockquote><p>🧭 <strong>Homelab 折腾系列</strong>(按阅读顺序):<a href="/posts/j4125-esxi-all-in-one-notes.html">J4125 全闪 AIO</a> → <a href="/posts/esxi-sata-passthrough-disaster-review.html">存储消失事故复盘</a> → <a href="/posts/32625d0d.html">OpenList 全家桶</a> → <a href="/posts/1c191034.html">局域网监控全家桶</a> → <strong><a href="/posts/d5624bc1.html">3D 服务拓扑</a></strong>。本文为系列第五篇。</p></blockquote><blockquote><p>💡 「服务部署在哪台主机的哪个端口」这件事,表格记不住、2D 图看不清、力导向图会乱。所以花了一个版本迭代出一个自定义 Three.js 场景:固定的网络层级 + 会转风扇的硬件模型 + 实时指标驱动,再配一套有时效的访问码门户放到公网。</p></blockquote><span id="more"></span><h2 id="0-为什么不用现成方案"><a href="#0-为什么不用现成方案" class="headerlink" title="0. 为什么不用现成方案"></a>0. 为什么不用现成方案</h2><p>动手前先排除了四个候选:</p><table><thead><tr><th>方案</th><th>结论</th></tr></thead><tbody><tr><td>3d-force-graph &#x2F; react-force-graph-3d</td><td>生态成熟,但<strong>力导向布局会打乱固定网络层级</strong></td></tr><tr><td>Grafana Node Graph</td><td>适合调用链,端口和主机卡交互展示不自由</td></tr><tr><td>Cytoscape.js</td><td>2D 图能力强,不是真 3D</td></tr><tr><td>NetBox Topology</td><td>适配 NetBox 资产模型,部署重,与现有 NetAlertX&#x2F;8789 栈冲突</td></tr></tbody></table><p>我的需求核心是清楚表达<strong>层级 + 端口归属</strong>,还要保留拖拽旋转、缩放、搜索、点击详情——所以最终用 Three.js 自定义场景,不用通用力导向图。</p><h2 id="1-分层设计"><a href="#1-分层设计" class="headerlink" title="1. 分层设计"></a>1. 分层设计</h2><p>拓扑按真实网络层级组织,而不是随机布局:</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">互联网 → 公网网关 → 主路由 → 主机 → 服务:端口</span><br></pre></td></tr></table></figure><p>12 个拓扑节点、56 条服务&#x2F;端口映射、25 台 LAN 设备。点击节点打开右侧详情,列出全部服务、端口和访问链接;选中主机还会展开 3D 服务轨道,按 Web&#x2F;API、监控、存储&#x2F;媒体、自动化&#x2F;通知分组。</p><p><img src="/img/minio-mirror/2026/11/02/6ae89ed100ec2.webp" alt="拓扑总览"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89f423a30c.webp" alt="服务轨道展开"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89ef5d18ad.webp" alt="端口锁定与详情"></p><p>快捷键:<code>/</code> 搜索、<code>O</code> 服务轨道、<code>E</code> 硬件剖视、<code>D</code> 故障演练、<code>Esc</code> 逐级退出。桌面端斜视 3D 布局,移动端自动切两列纵向布局。</p><h2 id="2-数据链路-浏览器不碰凭据"><a href="#2-数据链路-浏览器不碰凭据" class="headerlink" title="2. 数据链路:浏览器不碰凭据"></a>2. 数据链路:浏览器不碰凭据</h2><p>架构上最重要的一条约束:<strong>浏览器只访问同源接口</strong>,不接触 Beszel 凭据或数据库文件。</p><p><img src="/img/minio-mirror/2026/11/02/6ae89e68446d8.webp" alt="数据链路与公网访问"></p><ul><li><code>metrics_bridge.py</code> 以<strong>只读</strong>方式访问 Beszel 的 SQLite,合并 NetAlertX 在线状态和可选的 Kuma 状态页,每 15 秒<strong>原子更新</strong> <code>metrics.json</code></li><li><code>server.py</code> 负责静态文件和 8789 同源代理(<code>/api/status</code>、<code>/api/devices</code>),带缓存和后台预热,避免跨域和浏览器私网限制</li><li>指标超过 90 秒未更新自动标记 <code>STALE</code>,接口不可用时回退到静态拓扑状态;<code>/api/metrics/health</code> 暴露指标年龄供告警判断</li></ul><p>实时感的映射规则:CPU 驱动设备光晕和风扇转速,磁盘 I&#x2F;O 驱动硬盘灯频率,网络流量驱动连线光粒子密度与速度;NetAlertX 离线的设备熄灯、外壳降透明、连线变灰。</p><h2 id="3-硬件微缩模型-GLB-Draco"><a href="#3-硬件微缩模型-GLB-Draco" class="headerlink" title="3. 硬件微缩模型:GLB + Draco"></a>3. 硬件微缩模型:GLB + Draco</h2><p>路由器、NAS、1U 服务器、塔式 PC、Mac mini、SBC 六类硬件模型,程序化生成,不依赖第三方素材授权:</p><ul><li>GLB 分 <strong>high&#x2F;low 双档</strong>:桌面加载高模,移动端和低配设备自动加载低模;异步替换程序化外壳,加载失败自动回退</li><li>机箱带盘位、网口、状态灯、散热格栅和可动画风扇,LED 与风扇持续运行</li><li>12 个 GLB + Draco 运行时合计约 <strong>1.17 MiB</strong>,低于 8 MiB 首屏资源预算</li><li>Draco 解码器本地化(<code>public/draco/</code>),不依赖 CDN</li></ul><p><img src="/img/minio-mirror/2026/11/02/6ae89ea8ec6c5.webp" alt="GLB 硬件细节"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89e8d0a1d8.webp" alt="硬件爆炸视图"></p><p><code>npm run assets:verify</code> 会校验 12 个 GLB、文件头和体积预算——三个 CI workflow 都先跑它,防止资产回归。</p><h2 id="4-公网访问-访问码门户"><a href="#4-公网访问-访问码门户" class="headerlink" title="4. 公网访问:访问码门户"></a>4. 公网访问:访问码门户</h2><p>公网入口用独立 Cloudflare Tunnel(主域名 <code>topology.shallowrecall.top</code>,备用 <code>net3d</code>),两层权限:</p><ul><li><strong>访客入口 <code>/access</code></strong>:输入管理员生成的访问码——支持生效&#x2F;过期时间、最大兑换次数、会话时长、禁用&#x2F;延期&#x2F;删除;达到上限后新登录拒绝、已登录会话自然存续</li><li><strong>管理入口 <code>/admin</code></strong>:HTTP Basic Auth,支持快捷有效期、搜索、状态筛选、使用进度和移动端卡片布局</li></ul><p><img src="/img/minio-mirror/2026/11/02/6ae89dea57283.webp" alt="访问码门户"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89e08b3cf2.webp" alt="管理后台"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89df79ee95.webp" alt="移动端管理后台"></p><p>安全要点:</p><ul><li>原始访问码只在创建时显示一次,数据库只存 <strong>SHA-256 哈希</strong>;管理员密码只有 PBKDF2 哈希进环境文件(权限 600)</li><li>会话用 <strong>HMAC 签名 HttpOnly Cookie</strong>,且每次请求都重查数据库状态——禁用访问码会立即注销已有会话</li><li><code>/healthz</code> 匿名可访问供 Cloudflare&#x2F;Uptime Kuma 健康检查;其余页面、静态资源和 <code>/api/*</code> 都要有效会话</li><li>密码登录失败有基础限流,访问页与错误日志遮蔽访问码</li></ul><h2 id="5-CI-CD-Mock-构建-self-hosted-runner"><a href="#5-CI-CD-Mock-构建-self-hosted-runner" class="headerlink" title="5. CI&#x2F;CD:Mock 构建 + self-hosted runner"></a>5. CI&#x2F;CD:Mock 构建 + self-hosted runner</h2><p>三个 GitHub Actions workflow,全部先跑 <code>assets:verify</code> 和 <code>metrics:verify</code>:</p><ul><li><strong>CI</strong>:用 <code>VITE_MOCK_API=true</code> 的 Mock 数据构建,并用 Playwright 生成版本截图</li><li><strong>Deploy</strong>:main 更新后由 <code>.55</code> 上的 self-hosted runner(<code>debian-network-topology</code>)构建,<strong>只更新 <code>/opt/network-topology-3d/dist</code></strong>——不会覆盖 <code>server.py</code>、Basic Auth 环境文件或访问门户</li><li><strong>Release</strong>:推送 <code>v*</code> tag 时用 Mock 数据生成带截图描述的 GitHub Release</li></ul><p>部署面用两个 systemd 服务兜底:主服务 + metrics bridge(notify&#x2F;watchdog,进程卡死自动重启);bridge 告警接 ntfy,每 6 小时最多重复提醒一次。</p><h2 id="6-故障演练与-AI-助手"><a href="#6-故障演练与-AI-助手" class="headerlink" title="6. 故障演练与 AI 助手"></a>6. 故障演练与 AI 助手</h2><p>按 <code>D</code> 打开演练控制台:选择主机和故障服务注入<strong>纯前端合成离线事件</strong>,告警链按互联网 → 网关 → 路由 → 主机逐段点亮,故障设备红色呼吸、风扇降速;演练不写数据库、不发真实通知,最近一次演练持久化到浏览器可回放。</p><p>页面还内嵌了一个服务端 Agent(SSE 流式 + 工具调用),经 OpenAI-compatible 网关(如 new-api)接入,可查询实时状态、检索拓扑,并联动 3D 场景(选中节点、展开服务轨道、硬件剖视、巡检)。工具仅限白名单,管理操作不开放给模型。</p><p><img src="/img/minio-mirror/2026/11/02/6ae89ed100ec2.webp" alt="公网 3D 拓扑"></p><p><img src="/img/minio-mirror/2026/11/02/6ae89eb288895.webp" alt="移动端拓扑"></p><h2 id="7-版本路线"><a href="#7-版本路线" class="headerlink" title="7. 版本路线"></a>7. 版本路线</h2><ul><li><code>v1.0.0-baseline</code>:基础分层拓扑 + 详情面板</li><li><code>v1.1.0</code>:程序化硬件模型、节点聚焦镜头、自动巡检、开场动画</li><li><code>v1.2</code>:GLB 硬件资产 + 回退机制</li><li><code>v1.3</code>:静态拓扑状态回退</li><li><code>v1.4</code>:Beszel&#x2F;NetAlertX 实时遥测桥</li><li><code>v1.5</code>(当前):故障告警链、演练恢复、移动端演练</li></ul><p>源码与 Release:<code>github.com/ShallowRecall/network-topology-3d</code>(私有仓库)</p><blockquote><p>本文首发于 <a href="https://www.shallowrecall.top/">ShallowRecall</a>,转载请注明出处。</p></blockquote>]]></content>
+    
+    
+    <summary type="html">现成拓扑工具都不合身,于是用 Three.js 自研了一个分层 3D 拓扑:互联网 → 网关 → 路由 → 主机 → 服务:端口,Beszel/NetAlertX 实时遥测驱动风扇转速和光粒子,Draco 压缩的 GLB 硬件微缩模型,外加访问码门户和 CI 自动部署。</summary>
+    
+    
+    
+    <category term="技术笔记" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    
+    <category term="流程类" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E6%B5%81%E7%A8%8B%E7%B1%BB/"/>
+    
+    
+    <category term="Homelab" scheme="https://www.shallowrecall.top/tags/Homelab/"/>
+    
+    <category term="Cloudflare" scheme="https://www.shallowrecall.top/tags/Cloudflare/"/>
+    
+    <category term="Three.js" scheme="https://www.shallowrecall.top/tags/Three-js/"/>
+    
+    <category term="WebGL" scheme="https://www.shallowrecall.top/tags/WebGL/"/>
+    
+    <category term="可视化" scheme="https://www.shallowrecall.top/tags/%E5%8F%AF%E8%A7%86%E5%8C%96/"/>
+    
+    <category term="CI-CD" scheme="https://www.shallowrecall.top/tags/CI-CD/"/>
     
   </entry>
   
@@ -481,9 +481,9 @@
     <category term="macOS" scheme="https://www.shallowrecall.top/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/macOS/"/>
     
     
-    <category term="macOS" scheme="https://www.shallowrecall.top/tags/macOS/"/>
-    
     <category term="开发环境" scheme="https://www.shallowrecall.top/tags/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/"/>
+    
+    <category term="macOS" scheme="https://www.shallowrecall.top/tags/macOS/"/>
     
     <category term="Homebrew" scheme="https://www.shallowrecall.top/tags/Homebrew/"/>
     
